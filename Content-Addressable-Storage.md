@@ -10,6 +10,8 @@
 
 # References
 
+- [IPFS - Content Addressed, Versioned, P2P File System
+(DRAFT 3)](https://arxiv.org/pdf/1407.3561.pdf)
 - [Joao Paulo and Jos ˜ e Pereira. 2014. A survey and classification of storage deduplication systems. ACM ´
 Comput. Surv. 47, 1, Article 11 (May 2014), 30 pages.
 DOI: http://dx.doi.org/10.1145/2611778](https://repositorio.inesctec.pt/bitstream/123456789/4154/1/P-009-SED.pdf)
